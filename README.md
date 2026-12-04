@@ -3,7 +3,7 @@
 Analyzed 51,717 restaurants in Bangalore using Python, Pandas & Matplotlib.
 
 ## Dashboard
-![Dashboard](zomato_dashboard_title.png)
+![Dashboard](dashboard.png)
 
 ## Key Findings
 1. BTM has the most restaurants
